@@ -62,13 +62,13 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MTIT396&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MTIT396&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 <br/>
 
-<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=MTIT396&theme=tokyonight&hide_border=true" />
 
 </div>
 
